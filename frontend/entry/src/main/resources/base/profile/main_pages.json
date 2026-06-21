@@ -1,0 +1,24 @@
+{
+  "src": [
+    "pages/SplashPage",
+    "pages/LoginPage",
+    "pages/RegisterPage",
+    "pages/MainFrame",
+    "pages/HomePage",
+    "pages/PublishPage",
+    "pages/MessagesPage",
+    "pages/MyPage",
+    "pages/ProductDetailPage",
+    "pages/ChatPage",
+    "pages/OrderDetailPage",
+    "pages/MyProductsPage",
+    "pages/FavoritesPage",
+    "pages/NotificationsPage",
+    "pages/ProfileEditPage",
+    "pages/WebViewPage",
+    "pages/AdminDashboard",
+    "pages/AdminUserList",
+    "pages/AdminProductList",
+    "pages/AdminOrderList"
+  ]
+}

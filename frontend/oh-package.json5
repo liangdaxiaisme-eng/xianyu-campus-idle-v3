@@ -1,0 +1,13 @@
+{
+  "modelVersion": "6.0.1",
+  "name": "campus-idle-market",
+  "version": "1.0.0",
+  "description": "校园闲置集",
+  "main": "",
+  "author": "",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "@ohos/hypium": "1.0.19"
+  }
+}
